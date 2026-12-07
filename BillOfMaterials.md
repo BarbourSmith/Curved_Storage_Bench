@@ -2,10 +2,13 @@
 # Bill Of Materials 
  |Part|Number Needed|Price|Source| 
  |----|----------|-----|-----|
+|8 AWG copper battery cable lug, 1/4 in hole|12|$0.00||
+|8 AWG copper battery cable lug, 5/16 in hole|10|$0.00||
 |Bus bar, 12 terminals, 1/4 in stud, with cover, red|1|$0.00||
 |Bus bar, 12 terminals, 1/4 in stud, with cover, black|1|$0.00||
+|Ring terminal, #8 screw, 22-16 AWG|2|$0.00||
 |50mm 1/2 20 bolt|4|$2.00||
-|Aluminum U-channel, 1/2 x 1/2 x 1/16 in, 48 in length|6.22|$51.70|https://orangealuminum.com/c6305000500063/|
+|Aluminum U-channel, 1/2 x 1/2 x 1/16 in, 48 in length|2.4000000000000004|$19.96|https://orangealuminum.com/c6305000500063/|
 |RED WOLF 60A waterproof circuit breaker, surface mount, manual reset|5|$79.95|[Amazon](https://www.amazon.com/dp/B08LYG7ZYF?tag=maslowcnc01-20)|
 |Nilight 30 A RV shore power inlet, 125 V, NEMA L5-30P (50397RV)|1|$19.54|[Amazon](https://www.amazon.com/dp/B0CPSHZDF4?tag=maslowcnc01-20)|
 |YRDZXG 12V 5A 60W 24V to 12V Step-Down Power Adapter|1|$9.99|[Amazon](https://www.amazon.com/dp/B0CSPK54RC?tag=maslowcnc01-20)|
@@ -14,6 +17,8 @@
 |TRUVALUX 12V 100Ah LiFePO4 battery, Group 24, Bluetooth|8|$1519.92|[Amazon](https://www.amazon.com/dp/B0DZXDWJXR?tag=maslowcnc01-20)|
 |Geosiry 8 AWG 1 ft battery cables, 3/8 in lugs (pack of 1 red + 1 black)|5|$39.99|[Amazon](https://www.amazon.com/dp/B0F9WGB8Y8?tag=maslowcnc01-20)|
 |KeBen heavy duty power strip surge protector, individual switches, 6 ft, 15 A|1|$24.99|[Amazon](https://www.amazon.com/dp/B0G8J8RVSD?tag=maslowcnc01-20)|
-|Total: |38.22|$2148.03| |
+|Ancor 8 AWG marine battery cable, red (by the foot)|30|$59.70|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
+|Ancor 8 AWG marine battery cable, black (by the foot)|22|$43.78|https://www.wholesalemarine.com/ancor-8-gauge-marine-battery-cable-per-foot|
+|Total: |110.4|$2219.77| |
 
 _Amazon links in this list are affiliate links to fund development_
