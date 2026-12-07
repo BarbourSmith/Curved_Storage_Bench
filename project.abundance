@@ -68538,6 +68538,680 @@
           "fileTypeVersion": 1,
           "scaleToProjectUnits": true,
           "lastReloadedFromGithubAt": 1796603392754
+        },
+        {
+          "atomType": "GitHubMolecule",
+          "x": 0.7,
+          "y": 0.6,
+          "uniqueID": "id-59602",
+          "name": "Flat_End_Arc",
+          "ioValues": [
+            {
+              "name": "Angle",
+              "ioValue": 126
+            },
+            {
+              "name": "ID",
+              "ioValue": 1454
+            },
+            {
+              "name": "OD",
+              "ioValue": 1490
+            },
+            {
+              "name": "Thickness",
+              "ioValue": 457
+            }
+          ],
+          "topLevel": false,
+          "allAtoms": [
+            {
+              "atomType": "Output",
+              "x": 0.98,
+              "y": 0.5,
+              "uniqueID": "id-59573",
+              "ioValues": [
+                {
+                  "name": "number or geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0254,
+              "y": 0.1538,
+              "uniqueID": "id-59574",
+              "name": "Angle",
+              "options": []
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0254,
+              "y": 0.2462,
+              "uniqueID": "id-59575",
+              "name": "ID",
+              "options": []
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0254,
+              "y": 0.3385,
+              "uniqueID": "id-59576",
+              "name": "OD",
+              "options": []
+            },
+            {
+              "atomType": "Rotate",
+              "x": 0.3307,
+              "y": 0.5432,
+              "uniqueID": "id-59577",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "x-axis degrees",
+                  "ioValue": 0
+                },
+                {
+                  "name": "y-axis degrees",
+                  "ioValue": 0
+                },
+                {
+                  "name": "z-axis degrees",
+                  "ioValue": -153
+                }
+              ]
+            },
+            {
+              "atomType": "Equation",
+              "x": 0.1356,
+              "y": 0.6769,
+              "uniqueID": "id-59578",
+              "name": "A/-2-90",
+              "ioValues": [
+                {
+                  "name": "A",
+                  "ioValue": 126
+                }
+              ],
+              "currentEquation": "A/-2-90"
+            },
+            {
+              "atomType": "Intersection",
+              "x": 0.5271,
+              "y": 0.2089,
+              "uniqueID": "id-59579",
+              "ioValues": [
+                {
+                  "name": "geometry1",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "geometry2",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Extrude",
+              "x": 0.7163,
+              "y": 0.571,
+              "uniqueID": "id-59580",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "height",
+                  "ioValue": 457
+                }
+              ]
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0254,
+              "y": 0.4308,
+              "uniqueID": "id-59581",
+              "name": "Thickness",
+              "options": []
+            },
+            {
+              "atomType": "GitHubMolecule",
+              "x": 0.2765,
+              "y": 0.2479,
+              "uniqueID": "id-59582",
+              "name": "Concentric_Circles",
+              "ioValues": [
+                {
+                  "name": "OD",
+                  "ioValue": 1490
+                },
+                {
+                  "name": "ID",
+                  "ioValue": 1454
+                }
+              ],
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-59583",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Input",
+                  "x": 0.0254,
+                  "y": 0.1538,
+                  "uniqueID": "id-59584",
+                  "name": "OD",
+                  "type": "number",
+                  "options": []
+                },
+                {
+                  "atomType": "Input",
+                  "x": 0.0254,
+                  "y": 0.2462,
+                  "uniqueID": "id-59585",
+                  "name": "ID",
+                  "type": "number",
+                  "options": []
+                },
+                {
+                  "atomType": "Circle",
+                  "x": 0.4606,
+                  "y": 0.4257,
+                  "uniqueID": "id-59586",
+                  "ioValues": [
+                    {
+                      "name": "diameter",
+                      "ioValue": 1490
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Circle",
+                  "x": 0.4453,
+                  "y": 0.7264,
+                  "uniqueID": "id-59587",
+                  "ioValues": [
+                    {
+                      "name": "diameter",
+                      "ioValue": 1454
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Difference",
+                  "x": 0.6616,
+                  "y": 0.5507,
+                  "uniqueID": "id-59588",
+                  "ioValues": [
+                    {
+                      "name": "retain",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "remove",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "diameter",
+                  "ap1ID": "id-59584",
+                  "ap2ID": "id-59586"
+                },
+                {
+                  "ap2Name": "diameter",
+                  "ap1ID": "id-59585",
+                  "ap2ID": "id-59587"
+                },
+                {
+                  "ap2Name": "retain",
+                  "ap1ID": "id-59586",
+                  "ap2ID": "id-59588"
+                },
+                {
+                  "ap2Name": "remove",
+                  "ap1ID": "id-59587",
+                  "ap2ID": "id-59588"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-59588",
+                  "ap2ID": "id-59583"
+                }
+              ],
+              "parentRepo": {
+                "lastFoundGit": "2026-03-27T18:23:39.361Z",
+                "privateRepo": false,
+                "repoName": "Concentric_Circles",
+                "dateCreated": "2025-11-08T04:08:14Z",
+                "likes": 0,
+                "readMe": "https://raw.githubusercontent.com/BarbourSmith/Concentric_Circles/master/README.md?sanitize=true",
+                "yyyy": 2025,
+                "topMoleculeID": "id-1170",
+                "githubMoleculesUsed": [],
+                "html_url": "https://github.com/BarbourSmith/Concentric_Circles",
+                "topics": [],
+                "parentRepo": null,
+                "forks": 0,
+                "dateModified": "739563",
+                "ranking": 8.7,
+                "searchField": "concentric_circles barboursmith creates two concentric circles. the result is 2d ",
+                "owner": "BarbourSmith",
+                "description": "Creates two concentric circles. The result is 2D",
+                "contentURL": "https://raw.githubusercontent.com/BarbourSmith/Concentric_Circles/master/project.abundance?sanitize=true",
+                "svgURL": "https://raw.githubusercontent.com/BarbourSmith/Concentric_Circles/master/project.svg?sanitize=true",
+                "isLocal": false
+              },
+              "unitsKey": "Unitless",
+              "fileTypeVersion": 1
+            },
+            {
+              "atomType": "GitHubMolecule",
+              "x": 0.2044,
+              "y": 0.415,
+              "uniqueID": "id-59589",
+              "name": "SimpleArc",
+              "ioValues": [
+                {
+                  "name": "diameter",
+                  "ioValue": 1490
+                },
+                {
+                  "name": "degrees",
+                  "ioValue": 126
+                }
+              ],
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-59590",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Input",
+                  "x": 0.0254,
+                  "y": 0.1538,
+                  "uniqueID": "id-59591",
+                  "name": "diameter",
+                  "type": "number",
+                  "options": []
+                },
+                {
+                  "atomType": "Input",
+                  "x": 0.0254,
+                  "y": 0.2462,
+                  "uniqueID": "id-59592",
+                  "name": "degrees",
+                  "type": "number",
+                  "options": []
+                },
+                {
+                  "atomType": "Circle",
+                  "x": 0.2376,
+                  "y": 0.2351,
+                  "uniqueID": "id-59593",
+                  "ioValues": [
+                    {
+                      "name": "diameter",
+                      "ioValue": 1490
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Rectangle",
+                  "x": 0.2969,
+                  "y": 0.4762,
+                  "uniqueID": "id-59594",
+                  "ioValues": [
+                    {
+                      "name": "x length",
+                      "ioValue": 1490
+                    },
+                    {
+                      "name": "y length",
+                      "ioValue": 1490
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Equation",
+                  "x": 0.2949,
+                  "y": 0.6071,
+                  "uniqueID": "id-59595",
+                  "name": "x / 2",
+                  "ioValues": [
+                    {
+                      "name": "x",
+                      "ioValue": 1490
+                    }
+                  ],
+                  "currentEquation": "x / 2"
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.4238,
+                  "y": 0.4673,
+                  "uniqueID": "id-59596",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 745
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 0
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.4629,
+                  "y": 0.7143,
+                  "uniqueID": "id-59597",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": -745
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 0
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Equation",
+                  "x": 0.3678,
+                  "y": 0.7202,
+                  "uniqueID": "id-59598",
+                  "name": "-1 * x",
+                  "ioValues": [
+                    {
+                      "name": "x",
+                      "ioValue": 745
+                    }
+                  ],
+                  "currentEquation": "-1 * x"
+                },
+                {
+                  "atomType": "Rotate",
+                  "x": 0.5788,
+                  "y": 0.5387,
+                  "uniqueID": "id-59599",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": 126
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Difference",
+                  "x": 0.7025,
+                  "y": 0.3482,
+                  "uniqueID": "id-59600",
+                  "ioValues": [
+                    {
+                      "name": "retain",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "remove",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Difference",
+                  "x": 0.7806,
+                  "y": 0.5923,
+                  "uniqueID": "id-59601",
+                  "ioValues": [
+                    {
+                      "name": "retain",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "remove",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "diameter",
+                  "ap1ID": "id-59591",
+                  "ap2ID": "id-59593"
+                },
+                {
+                  "ap2Name": "x length",
+                  "ap1ID": "id-59591",
+                  "ap2ID": "id-59594"
+                },
+                {
+                  "ap2Name": "y length",
+                  "ap1ID": "id-59591",
+                  "ap2ID": "id-59594"
+                },
+                {
+                  "ap2Name": "x",
+                  "ap1ID": "id-59591",
+                  "ap2ID": "id-59595"
+                },
+                {
+                  "ap2Name": "z-axis degrees",
+                  "ap1ID": "id-59592",
+                  "ap2ID": "id-59599"
+                },
+                {
+                  "ap2Name": "retain",
+                  "ap1ID": "id-59593",
+                  "ap2ID": "id-59600"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-59594",
+                  "ap2ID": "id-59596"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-59594",
+                  "ap2ID": "id-59597"
+                },
+                {
+                  "ap2Name": "xDist",
+                  "ap1ID": "id-59595",
+                  "ap2ID": "id-59596"
+                },
+                {
+                  "ap2Name": "x",
+                  "ap1ID": "id-59595",
+                  "ap2ID": "id-59598"
+                },
+                {
+                  "ap2Name": "remove",
+                  "ap1ID": "id-59596",
+                  "ap2ID": "id-59600"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-59597",
+                  "ap2ID": "id-59599"
+                },
+                {
+                  "ap2Name": "xDist",
+                  "ap1ID": "id-59598",
+                  "ap2ID": "id-59597"
+                },
+                {
+                  "ap2Name": "remove",
+                  "ap1ID": "id-59599",
+                  "ap2ID": "id-59601"
+                },
+                {
+                  "ap2Name": "retain",
+                  "ap1ID": "id-59600",
+                  "ap2ID": "id-59601"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-59601",
+                  "ap2ID": "id-59590"
+                }
+              ],
+              "parentRepo": {
+                "lastFoundGit": "2026-03-27T18:23:39.361Z",
+                "privateRepo": false,
+                "repoName": "SimpleArc",
+                "dateCreated": "2025-12-06T04:41:04Z",
+                "likes": 0,
+                "readMe": "https://raw.githubusercontent.com/tristan-huber/SimpleArc/master/README.md?sanitize=true",
+                "yyyy": 2025,
+                "topMoleculeID": "id-8035",
+                "githubMoleculesUsed": [],
+                "html_url": "https://github.com/tristan-huber/SimpleArc",
+                "topics": [
+                  "abundance-tool"
+                ],
+                "parentRepo": null,
+                "forks": 0,
+                "dateModified": "739591",
+                "ranking": 0.3,
+                "searchField": "simplearc tristan-huber simple arc shape with outer radius, degrees abundance-tool",
+                "owner": "tristan-huber",
+                "description": "simple arc shape with outer radius, degrees",
+                "contentURL": "https://raw.githubusercontent.com/tristan-huber/SimpleArc/master/project.abundance?sanitize=true",
+                "svgURL": "https://raw.githubusercontent.com/tristan-huber/SimpleArc/master/project.svg?sanitize=true",
+                "isLocal": false
+              },
+              "unitsKey": "Inches",
+              "fileTypeVersion": 1
+            }
+          ],
+          "allConnectors": [
+            {
+              "ap2Name": "A",
+              "ap1ID": "id-59574",
+              "ap2ID": "id-59578"
+            },
+            {
+              "ap2Name": "degrees",
+              "ap1ID": "id-59574",
+              "ap2ID": "id-59589"
+            },
+            {
+              "ap2Name": "ID",
+              "ap1ID": "id-59575",
+              "ap2ID": "id-59582"
+            },
+            {
+              "ap2Name": "OD",
+              "ap1ID": "id-59576",
+              "ap2ID": "id-59582"
+            },
+            {
+              "ap2Name": "diameter",
+              "ap1ID": "id-59576",
+              "ap2ID": "id-59589"
+            },
+            {
+              "ap2Name": "geometry2",
+              "ap1ID": "id-59577",
+              "ap2ID": "id-59579"
+            },
+            {
+              "ap2Name": "z-axis degrees",
+              "ap1ID": "id-59578",
+              "ap2ID": "id-59577"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-59579",
+              "ap2ID": "id-59580"
+            },
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": "id-59580",
+              "ap2ID": "id-59573"
+            },
+            {
+              "ap2Name": "height",
+              "ap1ID": "id-59581",
+              "ap2ID": "id-59580"
+            },
+            {
+              "ap2Name": "geometry1",
+              "ap1ID": "id-59582",
+              "ap2ID": "id-59579"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-59589",
+              "ap2ID": "id-59577"
+            }
+          ],
+          "parentRepo": {
+            "owner": "BarbourSmith",
+            "repoName": "Flat_End_Arc",
+            "privateRepo": false
+          },
+          "unitsKey": "Unitless",
+          "fileTypeVersion": 1,
+          "scaleToProjectUnits": true,
+          "lastReloadedFromGithubAt": 1796604633926
         }
       ],
       "allConnectors": [],
