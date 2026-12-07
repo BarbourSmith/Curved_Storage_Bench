@@ -5,6 +5,7 @@
 |Bus bar, 12 terminals, 1/4 in stud, with cover, red|1|$0.00||
 |Bus bar, 12 terminals, 1/4 in stud, with cover, black|1|$0.00||
 |50mm 1/2 20 bolt|4|$2.00||
+|Aluminum U-channel, 1/2 x 1/2 x 1/16 in, 48 in length|6.26|$52.02|https://orangealuminum.com/c6305000500063/|
 |RED WOLF 60A waterproof circuit breaker, surface mount, manual reset|5|$79.95|[Amazon](https://www.amazon.com/dp/B08LYG7ZYF?tag=maslowcnc01-20)|
 |Nilight 30 A RV shore power inlet, 125 V, NEMA L5-30P (50397RV)|1|$19.54|[Amazon](https://www.amazon.com/dp/B0CPSHZDF4?tag=maslowcnc01-20)|
 |YRDZXG 12V 5A 60W 24V to 12V Step-Down Power Adapter|1|$9.99|[Amazon](https://www.amazon.com/dp/B0CSPK54RC?tag=maslowcnc01-20)|
@@ -13,6 +14,6 @@
 |TRUVALUX 12V 100Ah LiFePO4 battery, Group 24, Bluetooth|8|$1519.92|[Amazon](https://www.amazon.com/dp/B0DZXDWJXR?tag=maslowcnc01-20)|
 |Geosiry 8 AWG 1 ft battery cables, 3/8 in lugs (pack of 1 red + 1 black)|5|$39.99|[Amazon](https://www.amazon.com/dp/B0F9WGB8Y8?tag=maslowcnc01-20)|
 |KeBen heavy duty power strip surge protector, individual switches, 6 ft, 15 A|1|$24.99|[Amazon](https://www.amazon.com/dp/B0G8J8RVSD?tag=maslowcnc01-20)|
-|Total: |32|$2096.33| |
+|Total: |38.26|$2148.35| |
 
 _Amazon links in this list are affiliate links to fund development_

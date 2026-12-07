@@ -237,6 +237,10 @@
             {
               "name": "Lid_Angle",
               "ioValue": 0
+            },
+            {
+              "name": "Gutters",
+              "ioValue": "__GEOMETRY_INPUT__"
             }
           ],
           "topLevel": false,
@@ -6964,6 +6968,10 @@
                     {
                       "name": "Shape4",
                       "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape5",
+                      "ioValue": "__GEOMETRY_INPUT__"
                     }
                   ]
                 },
@@ -6979,6 +6987,415 @@
                     }
                   ],
                   "selectedColor": "Keep Out"
+                },
+                {
+                  "atomType": "Molecule",
+                  "x": 0.2,
+                  "y": 0.9,
+                  "uniqueID": "id-90507",
+                  "name": "Drain Holes",
+                  "topLevel": false,
+                  "allAtoms": [
+                    {
+                      "atomType": "Output",
+                      "x": 0.98,
+                      "y": 0.5,
+                      "uniqueID": "id-90509",
+                      "ioValues": [
+                        {
+                          "name": "number or geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Circle",
+                      "x": 0.05,
+                      "y": 0.5,
+                      "uniqueID": "id-90511",
+                      "ioValues": [
+                        {
+                          "name": "diameter",
+                          "ioValue": 16
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Extrude",
+                      "x": 0.15,
+                      "y": 0.5,
+                      "uniqueID": "id-90514",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "height",
+                          "ioValue": 60
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.25,
+                      "y": 0.5,
+                      "uniqueID": "id-90518",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": -30
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.4,
+                      "y": 0.1,
+                      "uniqueID": "id-90524",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": 250
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": 1180,
+                          "currentEquation": "Back_Y-70"
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": 0
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.4,
+                      "y": 0.25,
+                      "uniqueID": "id-90530",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": 700
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": 1180,
+                          "currentEquation": "Back_Y-70"
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": 0
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.4,
+                      "y": 0.4,
+                      "uniqueID": "id-90536",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": 1140,
+                          "currentEquation": "Half_Width-74"
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": 1180,
+                          "currentEquation": "Back_Y-70"
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": 0
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.4,
+                      "y": 0.55,
+                      "uniqueID": "id-90542",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": 1140,
+                          "currentEquation": "Half_Width-74"
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": 820,
+                          "currentEquation": "Corner_Y+55"
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": 0
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.4,
+                      "y": 0.7,
+                      "uniqueID": "id-90548",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": 1126,
+                          "currentEquation": "Half_Width-Back_Inset-Wood_Thickness-40"
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": 700,
+                          "currentEquation": "Corner_Y-65"
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": 0
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.4,
+                      "y": 0.85,
+                      "uniqueID": "id-90554",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": 1126,
+                          "currentEquation": "Half_Width-Back_Inset-Wood_Thickness-40"
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": 343,
+                          "currentEquation": "Arm_Front_Y+Wood_Thickness+45"
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": 0
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Assembly",
+                      "x": 0.6,
+                      "y": 0.4,
+                      "uniqueID": "id-90560",
+                      "ioValues": [
+                        {
+                          "name": "makeDisjoint",
+                          "ioValue": false
+                        },
+                        {
+                          "name": "Shape 1",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape2",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape3",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape4",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape5",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape6",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape7",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Rotate",
+                      "x": 0.72,
+                      "y": 0.6,
+                      "uniqueID": "id-90570",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "x-axis degrees",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "y-axis degrees",
+                          "ioValue": 180
+                        },
+                        {
+                          "name": "z-axis degrees",
+                          "ioValue": 0
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Assembly",
+                      "x": 0.85,
+                      "y": 0.5,
+                      "uniqueID": "id-90576",
+                      "ioValues": [
+                        {
+                          "name": "makeDisjoint",
+                          "ioValue": false
+                        },
+                        {
+                          "name": "Shape 1",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape2",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape3",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    }
+                  ],
+                  "allConnectors": [
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-90511",
+                      "ap2ID": "id-90514"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-90514",
+                      "ap2ID": "id-90518"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-90518",
+                      "ap2ID": "id-90524"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-90518",
+                      "ap2ID": "id-90530"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-90518",
+                      "ap2ID": "id-90536"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-90518",
+                      "ap2ID": "id-90542"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-90518",
+                      "ap2ID": "id-90548"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-90518",
+                      "ap2ID": "id-90554"
+                    },
+                    {
+                      "ap2Name": "Shape 1",
+                      "ap1ID": "id-90524",
+                      "ap2ID": "id-90560"
+                    },
+                    {
+                      "ap2Name": "Shape2",
+                      "ap1ID": "id-90530",
+                      "ap2ID": "id-90560"
+                    },
+                    {
+                      "ap2Name": "Shape3",
+                      "ap1ID": "id-90536",
+                      "ap2ID": "id-90560"
+                    },
+                    {
+                      "ap2Name": "Shape4",
+                      "ap1ID": "id-90542",
+                      "ap2ID": "id-90560"
+                    },
+                    {
+                      "ap2Name": "Shape5",
+                      "ap1ID": "id-90548",
+                      "ap2ID": "id-90560"
+                    },
+                    {
+                      "ap2Name": "Shape6",
+                      "ap1ID": "id-90554",
+                      "ap2ID": "id-90560"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-90560",
+                      "ap2ID": "id-90570"
+                    },
+                    {
+                      "ap2Name": "Shape 1",
+                      "ap1ID": "id-90560",
+                      "ap2ID": "id-90576"
+                    },
+                    {
+                      "ap2Name": "Shape2",
+                      "ap1ID": "id-90570",
+                      "ap2ID": "id-90576"
+                    },
+                    {
+                      "ap2Name": "number or geometry",
+                      "ap1ID": "id-90576",
+                      "ap2ID": "id-90509"
+                    }
+                  ],
+                  "fileTypeVersion": 1
                 }
               ],
               "allConnectors": [
@@ -7006,6 +7423,11 @@
                   "ap2Name": "number or geometry",
                   "ap1ID": "id-72006",
                   "ap2ID": "id-71804"
+                },
+                {
+                  "ap2Name": "Shape4",
+                  "ap1ID": "id-90507",
+                  "ap2ID": "id-71999"
                 }
               ],
               "fileTypeVersion": 1
@@ -7042,6 +7464,10 @@
                 },
                 {
                   "name": "Shape6",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape7",
                   "ioValue": "__GEOMETRY_INPUT__"
                 }
               ]
@@ -7091,6 +7517,28 @@
                 }
               ],
               "selectedColor": "Black"
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0254,
+              "y": 0.2462,
+              "uniqueID": "id-90500",
+              "name": "Gutters",
+              "type": "geometry",
+              "options": []
+            },
+            {
+              "atomType": "Color",
+              "x": 0.35,
+              "y": 0.9,
+              "uniqueID": "id-90503",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ],
+              "selectedColor": "Keep Out"
             }
           ],
           "allConnectors": [
@@ -7143,6 +7591,16 @@
               "ap2Name": "number or geometry",
               "ap1ID": "id-72024",
               "ap2ID": "id-70854"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-90500",
+              "ap2ID": "id-90503"
+            },
+            {
+              "ap2Name": "Shape6",
+              "ap1ID": "id-90503",
+              "ap2ID": "id-72009"
             }
           ],
           "fileTypeVersion": 1
@@ -70778,8 +71236,1804 @@
             {
               "name": "Shape3",
               "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape4",
+              "ioValue": "__GEOMETRY_INPUT__"
             }
           ]
+        },
+        {
+          "atomType": "Molecule",
+          "x": 0.45,
+          "y": 0.85,
+          "uniqueID": "id-90173",
+          "name": "Lid Gutters",
+          "ioValues": [
+            {
+              "name": "Stern_Pivot_Y",
+              "ioValue": 1265,
+              "currentEquation": "Back_Y+Back_Inset-15"
+            },
+            {
+              "name": "Stern_Pivot_Z",
+              "ioValue": 429.74294067332215,
+              "currentEquation": "Bench_Height-(Back_Y+Back_Inset-15-Inner_Radius)*sin(Drain_Slope*pi/180)-Wood_Thickness/2*cos(Drain_Slope*pi/180)"
+            },
+            {
+              "name": "Arm_Pivot_X",
+              "ioValue": 1189,
+              "currentEquation": "Half_Width-25"
+            },
+            {
+              "name": "Arm_Pivot_Z",
+              "ioValue": 431.961460116599,
+              "currentEquation": "Bench_Height-(Half_Width-25-sqrt((Inner_Radius+Wood_Thickness)^2-(Arm_Front_Y+Wood_Thickness)^2))*sin(Drain_Slope*pi/180)-Wood_Thickness/2*cos(Drain_Slope*pi/180)"
+            },
+            {
+              "name": "Gutter_Slope",
+              "ioValue": 5.2,
+              "currentEquation": "Drain_Slope+1.2"
+            }
+          ],
+          "topLevel": false,
+          "allAtoms": [
+            {
+              "atomType": "Output",
+              "x": 0.98,
+              "y": 0.5,
+              "uniqueID": "id-90175",
+              "ioValues": [
+                {
+                  "name": "number or geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0254,
+              "y": 0.1538,
+              "uniqueID": "id-90177",
+              "name": "Stern_Pivot_Y",
+              "type": "number",
+              "options": []
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0254,
+              "y": 0.2462,
+              "uniqueID": "id-90180",
+              "name": "Stern_Pivot_Z",
+              "type": "number",
+              "options": []
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0254,
+              "y": 0.3385,
+              "uniqueID": "id-90183",
+              "name": "Arm_Pivot_X",
+              "type": "number",
+              "options": []
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0254,
+              "y": 0.4308,
+              "uniqueID": "id-90186",
+              "name": "Arm_Pivot_Z",
+              "type": "number",
+              "options": []
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0254,
+              "y": 0.5231,
+              "uniqueID": "id-90189",
+              "name": "Gutter_Slope",
+              "type": "number",
+              "options": []
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.25,
+              "y": 0.15,
+              "uniqueID": "id-90192",
+              "name": "Center Lid Gutters",
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-90194",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Rectangle",
+                  "x": 0.1,
+                  "y": 0.5,
+                  "uniqueID": "id-90196",
+                  "ioValues": [
+                    {
+                      "name": "x length",
+                      "ioValue": 12.7
+                    },
+                    {
+                      "name": "y length",
+                      "ioValue": 12.7
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Extrude",
+                  "x": 0.22,
+                  "y": 0.5,
+                  "uniqueID": "id-90200",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "height",
+                      "ioValue": 712.9341527859278,
+                      "currentEquation": "(Back_Y+20-560)/cos(Gutter_Slope*pi/180)"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Add-BOM-Tag",
+                  "x": 0.34,
+                  "y": 0.5,
+                  "uniqueID": "id-90204",
+                  "name": "Add BOM Tag",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Item Name",
+                      "ioValue": "Aluminum U-channel, 1/2 x 1/2 x 1/16 in, 48 in length",
+                      "currentEquation": "Aluminum U-channel, 1/2 x 1/2 x 1/16 in, 48 in length"
+                    },
+                    {
+                      "name": "Number Needed",
+                      "ioValue": 0.58
+                    },
+                    {
+                      "name": "Cost (USD)",
+                      "ioValue": 4.82
+                    },
+                    {
+                      "name": "Source Link",
+                      "ioValue": "https://orangealuminum.com/c6305000500063/",
+                      "currentEquation": "https://orangealuminum.com/c6305000500063/"
+                    }
+                  ],
+                  "BOMitem": {
+                    "BOMitemName": "Aluminum U-channel, 1/2 x 1/2 x 1/16 in, 48 in length",
+                    "numberNeeded": 0.58,
+                    "costUSD": 4.82,
+                    "source": "https://orangealuminum.com/c6305000500063/"
+                  }
+                },
+                {
+                  "atomType": "Rotate",
+                  "x": 0.46,
+                  "y": 0.5,
+                  "uniqueID": "id-90211",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 84.8,
+                      "currentEquation": "88.8-Drain_Slope"
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": 0
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.62,
+                  "y": 0.35,
+                  "uniqueID": "id-90217",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 504.65,
+                      "currentEquation": "Center_Half_Width-Wood_Thickness/2-6.35"
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 1270,
+                      "currentEquation": "Back_Y+20"
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 396.05430423265943,
+                      "currentEquation": "Stern_Pivot_Z-Wood_Thickness/2/cos(Drain_Slope*pi/180)+(Stern_Pivot_Y-560)*tan(Drain_Slope*pi/180)-9.35-(Back_Y+20-560)*tan(Gutter_Slope*pi/180)"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.62,
+                  "y": 0.65,
+                  "uniqueID": "id-90223",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": -504.65,
+                      "currentEquation": "-1*(Center_Half_Width-Wood_Thickness/2-6.35)"
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 1270,
+                      "currentEquation": "Back_Y+20"
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 396.05430423265943,
+                      "currentEquation": "Stern_Pivot_Z-Wood_Thickness/2/cos(Drain_Slope*pi/180)+(Stern_Pivot_Y-560)*tan(Drain_Slope*pi/180)-9.35-(Back_Y+20-560)*tan(Gutter_Slope*pi/180)"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Assembly",
+                  "x": 0.8,
+                  "y": 0.5,
+                  "uniqueID": "id-90229",
+                  "ioValues": [
+                    {
+                      "name": "makeDisjoint",
+                      "ioValue": false
+                    },
+                    {
+                      "name": "Shape 1",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape2",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape3",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-90196",
+                  "ap2ID": "id-90200"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-90200",
+                  "ap2ID": "id-90204"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-90204",
+                  "ap2ID": "id-90211"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-90211",
+                  "ap2ID": "id-90217"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-90211",
+                  "ap2ID": "id-90223"
+                },
+                {
+                  "ap2Name": "Shape2",
+                  "ap1ID": "id-90217",
+                  "ap2ID": "id-90229"
+                },
+                {
+                  "ap2Name": "Shape 1",
+                  "ap1ID": "id-90223",
+                  "ap2ID": "id-90229"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-90229",
+                  "ap2ID": "id-90194"
+                }
+              ],
+              "fileTypeVersion": 1
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.25,
+              "y": 0.3,
+              "uniqueID": "id-90235",
+              "name": "Corner Inner Gutters",
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-90237",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Rectangle",
+                  "x": 0.1,
+                  "y": 0.5,
+                  "uniqueID": "id-90239",
+                  "ioValues": [
+                    {
+                      "name": "x length",
+                      "ioValue": 12.7
+                    },
+                    {
+                      "name": "y length",
+                      "ioValue": 12.7
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Extrude",
+                  "x": 0.22,
+                  "y": 0.5,
+                  "uniqueID": "id-90243",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "height",
+                      "ioValue": 748.0787941204453,
+                      "currentEquation": "(Back_Y+20-525)/cos(Gutter_Slope*pi/180)"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Add-BOM-Tag",
+                  "x": 0.34,
+                  "y": 0.5,
+                  "uniqueID": "id-90247",
+                  "name": "Add BOM Tag",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Item Name",
+                      "ioValue": "Aluminum U-channel, 1/2 x 1/2 x 1/16 in, 48 in length",
+                      "currentEquation": "Aluminum U-channel, 1/2 x 1/2 x 1/16 in, 48 in length"
+                    },
+                    {
+                      "name": "Number Needed",
+                      "ioValue": 0.61
+                    },
+                    {
+                      "name": "Cost (USD)",
+                      "ioValue": 5.07
+                    },
+                    {
+                      "name": "Source Link",
+                      "ioValue": "https://orangealuminum.com/c6305000500063/",
+                      "currentEquation": "https://orangealuminum.com/c6305000500063/"
+                    }
+                  ],
+                  "BOMitem": {
+                    "BOMitemName": "Aluminum U-channel, 1/2 x 1/2 x 1/16 in, 48 in length",
+                    "numberNeeded": 0.61,
+                    "costUSD": 5.07,
+                    "source": "https://orangealuminum.com/c6305000500063/"
+                  }
+                },
+                {
+                  "atomType": "Rotate",
+                  "x": 0.46,
+                  "y": 0.5,
+                  "uniqueID": "id-90254",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 84.8,
+                      "currentEquation": "88.8-Drain_Slope"
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": 0
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.62,
+                  "y": 0.35,
+                  "uniqueID": "id-90260",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 535.35,
+                      "currentEquation": "Center_Half_Width+Wood_Thickness/2+6.35"
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 1270,
+                      "currentEquation": "Back_Y+20"
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 391.4968323583641,
+                      "currentEquation": "Arm_Pivot_Z-Wood_Thickness/2/cos(Drain_Slope*pi/180)+(Arm_Pivot_X-(Center_Half_Width+Wood_Thickness/2+6.35))*tan(Drain_Slope*pi/180)-9.35-(Back_Y+20-525)*tan(Gutter_Slope*pi/180)"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.62,
+                  "y": 0.65,
+                  "uniqueID": "id-90266",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": -535.35,
+                      "currentEquation": "-1*(Center_Half_Width+Wood_Thickness/2+6.35)"
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 1270,
+                      "currentEquation": "Back_Y+20"
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 391.4968323583641,
+                      "currentEquation": "Arm_Pivot_Z-Wood_Thickness/2/cos(Drain_Slope*pi/180)+(Arm_Pivot_X-(Center_Half_Width+Wood_Thickness/2+6.35))*tan(Drain_Slope*pi/180)-9.35-(Back_Y+20-525)*tan(Gutter_Slope*pi/180)"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Assembly",
+                  "x": 0.8,
+                  "y": 0.5,
+                  "uniqueID": "id-90272",
+                  "ioValues": [
+                    {
+                      "name": "makeDisjoint",
+                      "ioValue": false
+                    },
+                    {
+                      "name": "Shape 1",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape2",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape3",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-90239",
+                  "ap2ID": "id-90243"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-90243",
+                  "ap2ID": "id-90247"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-90247",
+                  "ap2ID": "id-90254"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-90254",
+                  "ap2ID": "id-90260"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-90254",
+                  "ap2ID": "id-90266"
+                },
+                {
+                  "ap2Name": "Shape2",
+                  "ap1ID": "id-90260",
+                  "ap2ID": "id-90272"
+                },
+                {
+                  "ap2Name": "Shape 1",
+                  "ap1ID": "id-90266",
+                  "ap2ID": "id-90272"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-90272",
+                  "ap2ID": "id-90237"
+                }
+              ],
+              "fileTypeVersion": 1
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.25,
+              "y": 0.45,
+              "uniqueID": "id-90278",
+              "name": "Corner Outer Gutters",
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-90280",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Rectangle",
+                  "x": 0.1,
+                  "y": 0.5,
+                  "uniqueID": "id-90282",
+                  "ioValues": [
+                    {
+                      "name": "x length",
+                      "ioValue": 12.7
+                    },
+                    {
+                      "name": "y length",
+                      "ioValue": 12.7
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Extrude",
+                  "x": 0.22,
+                  "y": 0.5,
+                  "uniqueID": "id-90286",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "height",
+                      "ioValue": 496.0415091214765,
+                      "currentEquation": "(Back_Y+20-(Corner_Y+Wood_Thickness/2+2))/cos(Gutter_Slope*pi/180)"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Add-BOM-Tag",
+                  "x": 0.34,
+                  "y": 0.5,
+                  "uniqueID": "id-90290",
+                  "name": "Add BOM Tag",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Item Name",
+                      "ioValue": "Aluminum U-channel, 1/2 x 1/2 x 1/16 in, 48 in length",
+                      "currentEquation": "Aluminum U-channel, 1/2 x 1/2 x 1/16 in, 48 in length"
+                    },
+                    {
+                      "name": "Number Needed",
+                      "ioValue": 0.41
+                    },
+                    {
+                      "name": "Cost (USD)",
+                      "ioValue": 3.41
+                    },
+                    {
+                      "name": "Source Link",
+                      "ioValue": "https://orangealuminum.com/c6305000500063/",
+                      "currentEquation": "https://orangealuminum.com/c6305000500063/"
+                    }
+                  ],
+                  "BOMitem": {
+                    "BOMitemName": "Aluminum U-channel, 1/2 x 1/2 x 1/16 in, 48 in length",
+                    "numberNeeded": 0.41,
+                    "costUSD": 3.41,
+                    "source": "https://orangealuminum.com/c6305000500063/"
+                  }
+                },
+                {
+                  "atomType": "Rotate",
+                  "x": 0.46,
+                  "y": 0.5,
+                  "uniqueID": "id-90297",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 84.8,
+                      "currentEquation": "88.8-Drain_Slope"
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": 0
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.62,
+                  "y": 0.35,
+                  "uniqueID": "id-90303",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 1189.65,
+                      "currentEquation": "Half_Width-Wood_Thickness-6.35"
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 1270,
+                      "currentEquation": "Back_Y+20"
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 400.6076527740881,
+                      "currentEquation": "Stern_Pivot_Z-Wood_Thickness/2/cos(Drain_Slope*pi/180)+(Stern_Pivot_Y-(Corner_Y+Wood_Thickness/2+2))*tan(Drain_Slope*pi/180)-9.35-(Back_Y+20-(Corner_Y+Wood_Thickness/2+2))*tan(Gutter_Slope*pi/180)"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.62,
+                  "y": 0.65,
+                  "uniqueID": "id-90309",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": -1189.65,
+                      "currentEquation": "-1*(Half_Width-Wood_Thickness-6.35)"
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 1270,
+                      "currentEquation": "Back_Y+20"
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 400.6076527740881,
+                      "currentEquation": "Stern_Pivot_Z-Wood_Thickness/2/cos(Drain_Slope*pi/180)+(Stern_Pivot_Y-(Corner_Y+Wood_Thickness/2+2))*tan(Drain_Slope*pi/180)-9.35-(Back_Y+20-(Corner_Y+Wood_Thickness/2+2))*tan(Gutter_Slope*pi/180)"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Assembly",
+                  "x": 0.8,
+                  "y": 0.5,
+                  "uniqueID": "id-90315",
+                  "ioValues": [
+                    {
+                      "name": "makeDisjoint",
+                      "ioValue": false
+                    },
+                    {
+                      "name": "Shape 1",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape2",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape3",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-90282",
+                  "ap2ID": "id-90286"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-90286",
+                  "ap2ID": "id-90290"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-90290",
+                  "ap2ID": "id-90297"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-90297",
+                  "ap2ID": "id-90303"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-90297",
+                  "ap2ID": "id-90309"
+                },
+                {
+                  "ap2Name": "Shape2",
+                  "ap1ID": "id-90303",
+                  "ap2ID": "id-90315"
+                },
+                {
+                  "ap2Name": "Shape 1",
+                  "ap1ID": "id-90309",
+                  "ap2ID": "id-90315"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-90315",
+                  "ap2ID": "id-90280"
+                }
+              ],
+              "fileTypeVersion": 1
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.25,
+              "y": 0.6,
+              "uniqueID": "id-90321",
+              "name": "Arm Back Gutters",
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-90323",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Rectangle",
+                  "x": 0.08,
+                  "y": 0.5,
+                  "uniqueID": "id-90325",
+                  "ioValues": [
+                    {
+                      "name": "x length",
+                      "ioValue": 12.7
+                    },
+                    {
+                      "name": "y length",
+                      "ioValue": 12.7
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Extrude",
+                  "x": 0.18,
+                  "y": 0.5,
+                  "uniqueID": "id-90329",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "height",
+                      "ioValue": 667.7481853558338,
+                      "currentEquation": "(Half_Width-9-540)/cos(Gutter_Slope*pi/180)"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Add-BOM-Tag",
+                  "x": 0.28,
+                  "y": 0.5,
+                  "uniqueID": "id-90333",
+                  "name": "Add BOM Tag",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Item Name",
+                      "ioValue": "Aluminum U-channel, 1/2 x 1/2 x 1/16 in, 48 in length",
+                      "currentEquation": "Aluminum U-channel, 1/2 x 1/2 x 1/16 in, 48 in length"
+                    },
+                    {
+                      "name": "Number Needed",
+                      "ioValue": 0.55
+                    },
+                    {
+                      "name": "Cost (USD)",
+                      "ioValue": 4.57
+                    },
+                    {
+                      "name": "Source Link",
+                      "ioValue": "https://orangealuminum.com/c6305000500063/",
+                      "currentEquation": "https://orangealuminum.com/c6305000500063/"
+                    }
+                  ],
+                  "BOMitem": {
+                    "BOMitemName": "Aluminum U-channel, 1/2 x 1/2 x 1/16 in, 48 in length",
+                    "numberNeeded": 0.55,
+                    "costUSD": 4.57,
+                    "source": "https://orangealuminum.com/c6305000500063/"
+                  }
+                },
+                {
+                  "atomType": "Rotate",
+                  "x": 0.38,
+                  "y": 0.5,
+                  "uniqueID": "id-90340",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 84.8,
+                      "currentEquation": "88.8-Drain_Slope"
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": 0
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Rotate",
+                  "x": 0.5,
+                  "y": 0.35,
+                  "uniqueID": "id-90346",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": -90
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.65,
+                  "y": 0.35,
+                  "uniqueID": "id-90352",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 1205,
+                      "currentEquation": "Half_Width-9"
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 749.65,
+                      "currentEquation": "Corner_Y-Wood_Thickness/2-6.35"
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 398.452243024022,
+                      "currentEquation": "Arm_Pivot_Z-Wood_Thickness/2/cos(Drain_Slope*pi/180)+(Arm_Pivot_X-540)*tan(Drain_Slope*pi/180)-9.35-(Half_Width-9-540)*tan(Gutter_Slope*pi/180)"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Rotate",
+                  "x": 0.5,
+                  "y": 0.65,
+                  "uniqueID": "id-90358",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": 90
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.65,
+                  "y": 0.65,
+                  "uniqueID": "id-90364",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": -1205,
+                      "currentEquation": "-1*(Half_Width-9)"
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 749.65,
+                      "currentEquation": "Corner_Y-Wood_Thickness/2-6.35"
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 398.452243024022,
+                      "currentEquation": "Arm_Pivot_Z-Wood_Thickness/2/cos(Drain_Slope*pi/180)+(Arm_Pivot_X-540)*tan(Drain_Slope*pi/180)-9.35-(Half_Width-9-540)*tan(Gutter_Slope*pi/180)"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Assembly",
+                  "x": 0.82,
+                  "y": 0.5,
+                  "uniqueID": "id-90370",
+                  "ioValues": [
+                    {
+                      "name": "makeDisjoint",
+                      "ioValue": false
+                    },
+                    {
+                      "name": "Shape 1",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape2",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape3",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-90325",
+                  "ap2ID": "id-90329"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-90329",
+                  "ap2ID": "id-90333"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-90333",
+                  "ap2ID": "id-90340"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-90340",
+                  "ap2ID": "id-90346"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-90340",
+                  "ap2ID": "id-90358"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-90346",
+                  "ap2ID": "id-90352"
+                },
+                {
+                  "ap2Name": "Shape2",
+                  "ap1ID": "id-90352",
+                  "ap2ID": "id-90370"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-90358",
+                  "ap2ID": "id-90364"
+                },
+                {
+                  "ap2Name": "Shape 1",
+                  "ap1ID": "id-90364",
+                  "ap2ID": "id-90370"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-90370",
+                  "ap2ID": "id-90323"
+                }
+              ],
+              "fileTypeVersion": 1
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.25,
+              "y": 0.75,
+              "uniqueID": "id-90376",
+              "name": "Arm Front Gutters",
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-90378",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Rectangle",
+                  "x": 0.08,
+                  "y": 0.5,
+                  "uniqueID": "id-90380",
+                  "ioValues": [
+                    {
+                      "name": "x length",
+                      "ioValue": 12.7
+                    },
+                    {
+                      "name": "y length",
+                      "ioValue": 12.7
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Extrude",
+                  "x": 0.18,
+                  "y": 0.5,
+                  "uniqueID": "id-90384",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "height",
+                      "ioValue": 517.128293922187,
+                      "currentEquation": "(Half_Width-9-690)/cos(Gutter_Slope*pi/180)"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Add-BOM-Tag",
+                  "x": 0.28,
+                  "y": 0.5,
+                  "uniqueID": "id-90388",
+                  "name": "Add BOM Tag",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Item Name",
+                      "ioValue": "Aluminum U-channel, 1/2 x 1/2 x 1/16 in, 48 in length",
+                      "currentEquation": "Aluminum U-channel, 1/2 x 1/2 x 1/16 in, 48 in length"
+                    },
+                    {
+                      "name": "Number Needed",
+                      "ioValue": 0.42
+                    },
+                    {
+                      "name": "Cost (USD)",
+                      "ioValue": 3.49
+                    },
+                    {
+                      "name": "Source Link",
+                      "ioValue": "https://orangealuminum.com/c6305000500063/",
+                      "currentEquation": "https://orangealuminum.com/c6305000500063/"
+                    }
+                  ],
+                  "BOMitem": {
+                    "BOMitemName": "Aluminum U-channel, 1/2 x 1/2 x 1/16 in, 48 in length",
+                    "numberNeeded": 0.42,
+                    "costUSD": 3.49,
+                    "source": "https://orangealuminum.com/c6305000500063/"
+                  }
+                },
+                {
+                  "atomType": "Rotate",
+                  "x": 0.38,
+                  "y": 0.5,
+                  "uniqueID": "id-90395",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 84.8,
+                      "currentEquation": "88.8-Drain_Slope"
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": 0
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Rotate",
+                  "x": 0.5,
+                  "y": 0.35,
+                  "uniqueID": "id-90401",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": -90
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.65,
+                  "y": 0.35,
+                  "uniqueID": "id-90407",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 1205,
+                      "currentEquation": "Half_Width-9"
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 304.35,
+                      "currentEquation": "Arm_Front_Y+Wood_Thickness+6.35"
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 401.61429062223635,
+                      "currentEquation": "Arm_Pivot_Z-Wood_Thickness/2/cos(Drain_Slope*pi/180)+(Arm_Pivot_X-690)*tan(Drain_Slope*pi/180)-9.35-(Half_Width-9-690)*tan(Gutter_Slope*pi/180)"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Rotate",
+                  "x": 0.5,
+                  "y": 0.65,
+                  "uniqueID": "id-90413",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": 90
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.65,
+                  "y": 0.65,
+                  "uniqueID": "id-90419",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": -1205,
+                      "currentEquation": "-1*(Half_Width-9)"
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 304.35,
+                      "currentEquation": "Arm_Front_Y+Wood_Thickness+6.35"
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 401.61429062223635,
+                      "currentEquation": "Arm_Pivot_Z-Wood_Thickness/2/cos(Drain_Slope*pi/180)+(Arm_Pivot_X-690)*tan(Drain_Slope*pi/180)-9.35-(Half_Width-9-690)*tan(Gutter_Slope*pi/180)"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Assembly",
+                  "x": 0.82,
+                  "y": 0.5,
+                  "uniqueID": "id-90425",
+                  "ioValues": [
+                    {
+                      "name": "makeDisjoint",
+                      "ioValue": false
+                    },
+                    {
+                      "name": "Shape 1",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape2",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape3",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-90380",
+                  "ap2ID": "id-90384"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-90384",
+                  "ap2ID": "id-90388"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-90388",
+                  "ap2ID": "id-90395"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-90395",
+                  "ap2ID": "id-90401"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-90395",
+                  "ap2ID": "id-90413"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-90401",
+                  "ap2ID": "id-90407"
+                },
+                {
+                  "ap2Name": "Shape2",
+                  "ap1ID": "id-90407",
+                  "ap2ID": "id-90425"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-90413",
+                  "ap2ID": "id-90419"
+                },
+                {
+                  "ap2Name": "Shape 1",
+                  "ap1ID": "id-90419",
+                  "ap2ID": "id-90425"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-90425",
+                  "ap2ID": "id-90378"
+                }
+              ],
+              "fileTypeVersion": 1
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.25,
+              "y": 0.9,
+              "uniqueID": "id-90431",
+              "name": "Corner Front Gutters",
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-90433",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Rectangle",
+                  "x": 0.08,
+                  "y": 0.5,
+                  "uniqueID": "id-90435",
+                  "ioValues": [
+                    {
+                      "name": "x length",
+                      "ioValue": 12.7
+                    },
+                    {
+                      "name": "y length",
+                      "ioValue": 12.7
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Extrude",
+                  "x": 0.18,
+                  "y": 0.5,
+                  "uniqueID": "id-90439",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "height",
+                      "ioValue": 679.7977766705255,
+                      "currentEquation": "(Half_Width+3-540)/cos(Gutter_Slope*pi/180)"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Add-BOM-Tag",
+                  "x": 0.28,
+                  "y": 0.5,
+                  "uniqueID": "id-90443",
+                  "name": "Add BOM Tag",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Item Name",
+                      "ioValue": "Aluminum U-channel, 1/2 x 1/2 x 1/16 in, 48 in length",
+                      "currentEquation": "Aluminum U-channel, 1/2 x 1/2 x 1/16 in, 48 in length"
+                    },
+                    {
+                      "name": "Number Needed",
+                      "ioValue": 0.56
+                    },
+                    {
+                      "name": "Cost (USD)",
+                      "ioValue": 4.65
+                    },
+                    {
+                      "name": "Source Link",
+                      "ioValue": "https://orangealuminum.com/c6305000500063/",
+                      "currentEquation": "https://orangealuminum.com/c6305000500063/"
+                    }
+                  ],
+                  "BOMitem": {
+                    "BOMitemName": "Aluminum U-channel, 1/2 x 1/2 x 1/16 in, 48 in length",
+                    "numberNeeded": 0.56,
+                    "costUSD": 4.65,
+                    "source": "https://orangealuminum.com/c6305000500063/"
+                  }
+                },
+                {
+                  "atomType": "Rotate",
+                  "x": 0.38,
+                  "y": 0.5,
+                  "uniqueID": "id-90450",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 84.8,
+                      "currentEquation": "88.8-Drain_Slope"
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": 0
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Rotate",
+                  "x": 0.5,
+                  "y": 0.35,
+                  "uniqueID": "id-90456",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": -90
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.65,
+                  "y": 0.35,
+                  "uniqueID": "id-90462",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 1217,
+                      "currentEquation": "Half_Width+3"
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 780.35,
+                      "currentEquation": "Corner_Y+Wood_Thickness/2+6.35"
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 383.64916648664985,
+                      "currentEquation": "Stern_Pivot_Z-Wood_Thickness/2/cos(Drain_Slope*pi/180)+(Stern_Pivot_Y-(Corner_Y+Wood_Thickness/2+6.35))*tan(Drain_Slope*pi/180)-9.35-(Half_Width+3-540)*tan(Gutter_Slope*pi/180)"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Rotate",
+                  "x": 0.5,
+                  "y": 0.65,
+                  "uniqueID": "id-90468",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": 90
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.65,
+                  "y": 0.65,
+                  "uniqueID": "id-90474",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": -1217,
+                      "currentEquation": "-1*(Half_Width+3)"
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 780.35,
+                      "currentEquation": "Corner_Y+Wood_Thickness/2+6.35"
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 383.64916648664985,
+                      "currentEquation": "Stern_Pivot_Z-Wood_Thickness/2/cos(Drain_Slope*pi/180)+(Stern_Pivot_Y-(Corner_Y+Wood_Thickness/2+6.35))*tan(Drain_Slope*pi/180)-9.35-(Half_Width+3-540)*tan(Gutter_Slope*pi/180)"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Assembly",
+                  "x": 0.82,
+                  "y": 0.5,
+                  "uniqueID": "id-90480",
+                  "ioValues": [
+                    {
+                      "name": "makeDisjoint",
+                      "ioValue": false
+                    },
+                    {
+                      "name": "Shape 1",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape2",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape3",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-90435",
+                  "ap2ID": "id-90439"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-90439",
+                  "ap2ID": "id-90443"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-90443",
+                  "ap2ID": "id-90450"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-90450",
+                  "ap2ID": "id-90456"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-90450",
+                  "ap2ID": "id-90468"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-90456",
+                  "ap2ID": "id-90462"
+                },
+                {
+                  "ap2Name": "Shape2",
+                  "ap1ID": "id-90462",
+                  "ap2ID": "id-90480"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-90468",
+                  "ap2ID": "id-90474"
+                },
+                {
+                  "ap2Name": "Shape 1",
+                  "ap1ID": "id-90474",
+                  "ap2ID": "id-90480"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-90480",
+                  "ap2ID": "id-90433"
+                }
+              ],
+              "fileTypeVersion": 1
+            },
+            {
+              "atomType": "Assembly",
+              "x": 0.6,
+              "y": 0.5,
+              "uniqueID": "id-90486",
+              "ioValues": [
+                {
+                  "name": "makeDisjoint",
+                  "ioValue": false
+                },
+                {
+                  "name": "Shape 1",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape2",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape3",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape4",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape5",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape6",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape7",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Color",
+              "x": 0.8,
+              "y": 0.5,
+              "uniqueID": "id-90496",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ],
+              "selectedColor": "Grey"
+            }
+          ],
+          "allConnectors": [
+            {
+              "ap2Name": "Shape 1",
+              "ap1ID": "id-90192",
+              "ap2ID": "id-90486"
+            },
+            {
+              "ap2Name": "Shape2",
+              "ap1ID": "id-90235",
+              "ap2ID": "id-90486"
+            },
+            {
+              "ap2Name": "Shape3",
+              "ap1ID": "id-90278",
+              "ap2ID": "id-90486"
+            },
+            {
+              "ap2Name": "Shape4",
+              "ap1ID": "id-90321",
+              "ap2ID": "id-90486"
+            },
+            {
+              "ap2Name": "Shape5",
+              "ap1ID": "id-90376",
+              "ap2ID": "id-90486"
+            },
+            {
+              "ap2Name": "Shape6",
+              "ap1ID": "id-90431",
+              "ap2ID": "id-90486"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-90486",
+              "ap2ID": "id-90496"
+            },
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": "id-90496",
+              "ap2ID": "id-90175"
+            }
+          ],
+          "fileTypeVersion": 1
         }
       ],
       "allConnectors": [
@@ -70802,6 +73056,16 @@
           "ap2Name": "number or geometry",
           "ap1ID": "id-83696",
           "ap2ID": "id-69307"
+        },
+        {
+          "ap2Name": "Gutters",
+          "ap1ID": "id-90173",
+          "ap2ID": "id-70852"
+        },
+        {
+          "ap2Name": "Shape3",
+          "ap1ID": "id-90173",
+          "ap2ID": "id-83696"
         }
       ],
       "fileTypeVersion": 1
