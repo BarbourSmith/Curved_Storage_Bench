@@ -4,6 +4,12 @@
 
 ![](/project.png)
 
+## Inputs
+
+- **Wood_Thickness** (number)
+- **Lid_Angle** (range)
+
+
 
 
  
