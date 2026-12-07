@@ -1218,8 +1218,8 @@
                         },
                         {
                           "name": "height",
-                          "ioValue": 419.7221244488672,
-                          "currentEquation": "Bench_Height-Wood_Thickness*cos(Drain_Slope*pi/180)-(Back_Y-Inner_Radius)*tan(Drain_Slope*pi/180)-2"
+                          "ioValue": 418.2221244488672,
+                          "currentEquation": "Bench_Height-Wood_Thickness*cos(Drain_Slope*pi/180)-(Back_Y-Inner_Radius)*tan(Drain_Slope*pi/180)-3.5"
                         }
                       ]
                     },
@@ -4887,8 +4887,8 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 431.20374634618776,
-                          "currentEquation": "Bench_Height-(Half_Width-Wood_Thickness-16.5-sqrt(Inner_Radius^2-(Arm_Front_Y+Wood_Thickness+1.5)^2))*sin(Drain_Slope*pi/180)-Wood_Thickness/2*cos(Drain_Slope*pi/180)"
+                          "ioValue": 432.6241466171682,
+                          "currentEquation": "Bench_Height-(Half_Width-Wood_Thickness-16.5-sqrt((Inner_Radius+Wood_Thickness)^2-(Arm_Front_Y+Wood_Thickness)^2))*sin(Drain_Slope*pi/180)-Wood_Thickness/2*cos(Drain_Slope*pi/180)"
                         }
                       ]
                     },
@@ -4987,8 +4987,8 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 431.20374634618776,
-                          "currentEquation": "Bench_Height-(Half_Width-Wood_Thickness-16.5-sqrt(Inner_Radius^2-(Arm_Front_Y+Wood_Thickness+1.5)^2))*sin(Drain_Slope*pi/180)-Wood_Thickness/2*cos(Drain_Slope*pi/180)"
+                          "ioValue": 432.6241466171682,
+                          "currentEquation": "Bench_Height-(Half_Width-Wood_Thickness-16.5-sqrt((Inner_Radius+Wood_Thickness)^2-(Arm_Front_Y+Wood_Thickness)^2))*sin(Drain_Slope*pi/180)-Wood_Thickness/2*cos(Drain_Slope*pi/180)"
                         }
                       ]
                     },
