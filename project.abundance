@@ -6992,15 +6992,15 @@
                   "atomType": "Molecule",
                   "x": 0.2,
                   "y": 0.9,
-                  "uniqueID": "id-90507",
-                  "name": "Drain Holes",
+                  "uniqueID": "id-90583",
+                  "name": "Scuppers",
                   "topLevel": false,
                   "allAtoms": [
                     {
                       "atomType": "Output",
                       "x": 0.98,
                       "y": 0.5,
-                      "uniqueID": "id-90509",
+                      "uniqueID": "id-90585",
                       "ioValues": [
                         {
                           "name": "number or geometry",
@@ -7009,216 +7009,800 @@
                       ]
                     },
                     {
-                      "atomType": "Circle",
-                      "x": 0.05,
-                      "y": 0.5,
-                      "uniqueID": "id-90511",
-                      "ioValues": [
-                        {
-                          "name": "diameter",
-                          "ioValue": 16
-                        }
-                      ]
-                    },
-                    {
-                      "atomType": "Extrude",
-                      "x": 0.15,
-                      "y": 0.5,
-                      "uniqueID": "id-90514",
-                      "ioValues": [
-                        {
-                          "name": "geometry",
-                          "ioValue": "__GEOMETRY_INPUT__"
-                        },
-                        {
-                          "name": "height",
-                          "ioValue": 60
-                        }
-                      ]
-                    },
-                    {
-                      "atomType": "Move",
-                      "x": 0.25,
-                      "y": 0.5,
-                      "uniqueID": "id-90518",
-                      "ioValues": [
-                        {
-                          "name": "geometry",
-                          "ioValue": "__GEOMETRY_INPUT__"
-                        },
-                        {
-                          "name": "xDist",
-                          "ioValue": 0
-                        },
-                        {
-                          "name": "yDist",
-                          "ioValue": 0
-                        },
-                        {
-                          "name": "zDist",
-                          "ioValue": -30
-                        }
-                      ]
-                    },
-                    {
-                      "atomType": "Move",
-                      "x": 0.4,
-                      "y": 0.1,
-                      "uniqueID": "id-90524",
-                      "ioValues": [
-                        {
-                          "name": "geometry",
-                          "ioValue": "__GEOMETRY_INPUT__"
-                        },
-                        {
-                          "name": "xDist",
-                          "ioValue": 250
-                        },
-                        {
-                          "name": "yDist",
-                          "ioValue": 1180,
-                          "currentEquation": "Back_Y-70"
-                        },
-                        {
-                          "name": "zDist",
-                          "ioValue": 0
-                        }
-                      ]
-                    },
-                    {
-                      "atomType": "Move",
-                      "x": 0.4,
+                      "atomType": "Molecule",
+                      "x": 0.2,
                       "y": 0.25,
-                      "uniqueID": "id-90530",
-                      "ioValues": [
+                      "uniqueID": "id-90587",
+                      "name": "Back Scuppers",
+                      "topLevel": false,
+                      "allAtoms": [
                         {
-                          "name": "geometry",
-                          "ioValue": "__GEOMETRY_INPUT__"
+                          "atomType": "Output",
+                          "x": 0.98,
+                          "y": 0.5,
+                          "uniqueID": "id-90589",
+                          "ioValues": [
+                            {
+                              "name": "number or geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ]
                         },
                         {
-                          "name": "xDist",
-                          "ioValue": 700
+                          "atomType": "Rectangle",
+                          "x": 0.05,
+                          "y": 0.5,
+                          "uniqueID": "id-90591",
+                          "ioValues": [
+                            {
+                              "name": "x length",
+                              "ioValue": 25
+                            },
+                            {
+                              "name": "y length",
+                              "ioValue": 40
+                            }
+                          ]
                         },
                         {
-                          "name": "yDist",
-                          "ioValue": 1180,
-                          "currentEquation": "Back_Y-70"
+                          "atomType": "Extrude",
+                          "x": 0.15,
+                          "y": 0.5,
+                          "uniqueID": "id-90595",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "height",
+                              "ioValue": 62
+                            }
+                          ]
                         },
                         {
-                          "name": "zDist",
-                          "ioValue": 0
+                          "atomType": "Move",
+                          "x": 0.25,
+                          "y": 0.5,
+                          "uniqueID": "id-90599",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "xDist",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "yDist",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "zDist",
+                              "ioValue": -31
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Move",
+                          "x": 0.45,
+                          "y": 0.1,
+                          "uniqueID": "id-90605",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "xDist",
+                              "ioValue": 420
+                            },
+                            {
+                              "name": "yDist",
+                              "ioValue": 1241,
+                              "currentEquation": "Back_Y-Wood_Thickness/2"
+                            },
+                            {
+                              "name": "zDist",
+                              "ioValue": 0
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Move",
+                          "x": 0.45,
+                          "y": 0.3,
+                          "uniqueID": "id-90611",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "xDist",
+                              "ioValue": 484.5
+                            },
+                            {
+                              "name": "yDist",
+                              "ioValue": 1241,
+                              "currentEquation": "Back_Y-Wood_Thickness/2"
+                            },
+                            {
+                              "name": "zDist",
+                              "ioValue": 0
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Move",
+                          "x": 0.45,
+                          "y": 0.5,
+                          "uniqueID": "id-90617",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "xDist",
+                              "ioValue": 700
+                            },
+                            {
+                              "name": "yDist",
+                              "ioValue": 1241,
+                              "currentEquation": "Back_Y-Wood_Thickness/2"
+                            },
+                            {
+                              "name": "zDist",
+                              "ioValue": 0
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Move",
+                          "x": 0.45,
+                          "y": 0.7,
+                          "uniqueID": "id-90623",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "xDist",
+                              "ioValue": 1140,
+                              "currentEquation": "Half_Width-Wood_Thickness-56"
+                            },
+                            {
+                              "name": "yDist",
+                              "ioValue": 1241,
+                              "currentEquation": "Back_Y-Wood_Thickness/2"
+                            },
+                            {
+                              "name": "zDist",
+                              "ioValue": 0
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Move",
+                          "x": 0.45,
+                          "y": 0.9,
+                          "uniqueID": "id-90629",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "xDist",
+                              "ioValue": 1100,
+                              "currentEquation": "Half_Width-Back_Inset-Wood_Thickness-66"
+                            },
+                            {
+                              "name": "yDist",
+                              "ioValue": 289,
+                              "currentEquation": "Arm_Front_Y+Wood_Thickness/2"
+                            },
+                            {
+                              "name": "zDist",
+                              "ioValue": 0
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Assembly",
+                          "x": 0.7,
+                          "y": 0.5,
+                          "uniqueID": "id-90635",
+                          "ioValues": [
+                            {
+                              "name": "makeDisjoint",
+                              "ioValue": false
+                            },
+                            {
+                              "name": "Shape 1",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "Shape2",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "Shape3",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "Shape4",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "Shape5",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "Shape6",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ]
                         }
-                      ]
+                      ],
+                      "allConnectors": [
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-90591",
+                          "ap2ID": "id-90595"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-90595",
+                          "ap2ID": "id-90599"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-90599",
+                          "ap2ID": "id-90605"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-90599",
+                          "ap2ID": "id-90611"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-90599",
+                          "ap2ID": "id-90617"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-90599",
+                          "ap2ID": "id-90623"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-90599",
+                          "ap2ID": "id-90629"
+                        },
+                        {
+                          "ap2Name": "Shape 1",
+                          "ap1ID": "id-90605",
+                          "ap2ID": "id-90635"
+                        },
+                        {
+                          "ap2Name": "Shape2",
+                          "ap1ID": "id-90611",
+                          "ap2ID": "id-90635"
+                        },
+                        {
+                          "ap2Name": "Shape3",
+                          "ap1ID": "id-90617",
+                          "ap2ID": "id-90635"
+                        },
+                        {
+                          "ap2Name": "Shape4",
+                          "ap1ID": "id-90623",
+                          "ap2ID": "id-90635"
+                        },
+                        {
+                          "ap2Name": "Shape5",
+                          "ap1ID": "id-90629",
+                          "ap2ID": "id-90635"
+                        },
+                        {
+                          "ap2Name": "number or geometry",
+                          "ap1ID": "id-90635",
+                          "ap2ID": "id-90589"
+                        }
+                      ],
+                      "fileTypeVersion": 1
                     },
                     {
-                      "atomType": "Move",
-                      "x": 0.4,
-                      "y": 0.4,
-                      "uniqueID": "id-90536",
-                      "ioValues": [
+                      "atomType": "Molecule",
+                      "x": 0.2,
+                      "y": 0.5,
+                      "uniqueID": "id-90644",
+                      "name": "Side Scuppers",
+                      "topLevel": false,
+                      "allAtoms": [
                         {
-                          "name": "geometry",
-                          "ioValue": "__GEOMETRY_INPUT__"
+                          "atomType": "Output",
+                          "x": 0.98,
+                          "y": 0.5,
+                          "uniqueID": "id-90646",
+                          "ioValues": [
+                            {
+                              "name": "number or geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ]
                         },
                         {
-                          "name": "xDist",
-                          "ioValue": 1140,
-                          "currentEquation": "Half_Width-74"
+                          "atomType": "Rectangle",
+                          "x": 0.05,
+                          "y": 0.5,
+                          "uniqueID": "id-90648",
+                          "ioValues": [
+                            {
+                              "name": "x length",
+                              "ioValue": 40
+                            },
+                            {
+                              "name": "y length",
+                              "ioValue": 25
+                            }
+                          ]
                         },
                         {
-                          "name": "yDist",
-                          "ioValue": 1180,
-                          "currentEquation": "Back_Y-70"
+                          "atomType": "Extrude",
+                          "x": 0.15,
+                          "y": 0.5,
+                          "uniqueID": "id-90652",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "height",
+                              "ioValue": 62
+                            }
+                          ]
                         },
                         {
-                          "name": "zDist",
-                          "ioValue": 0
+                          "atomType": "Move",
+                          "x": 0.25,
+                          "y": 0.5,
+                          "uniqueID": "id-90656",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "xDist",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "yDist",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "zDist",
+                              "ioValue": -31
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Move",
+                          "x": 0.45,
+                          "y": 0.2,
+                          "uniqueID": "id-90662",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "xDist",
+                              "ioValue": 1205,
+                              "currentEquation": "Half_Width-Wood_Thickness/2"
+                            },
+                            {
+                              "name": "yDist",
+                              "ioValue": 1000
+                            },
+                            {
+                              "name": "zDist",
+                              "ioValue": 0
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Move",
+                          "x": 0.45,
+                          "y": 0.5,
+                          "uniqueID": "id-90668",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "xDist",
+                              "ioValue": 1175,
+                              "currentEquation": "Half_Width-Back_Inset-Wood_Thickness/2"
+                            },
+                            {
+                              "name": "yDist",
+                              "ioValue": 343,
+                              "currentEquation": "Arm_Front_Y+Wood_Thickness+45"
+                            },
+                            {
+                              "name": "zDist",
+                              "ioValue": 0
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Move",
+                          "x": 0.45,
+                          "y": 0.8,
+                          "uniqueID": "id-90674",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "xDist",
+                              "ioValue": 1175,
+                              "currentEquation": "Half_Width-Back_Inset-Wood_Thickness/2"
+                            },
+                            {
+                              "name": "yDist",
+                              "ioValue": 700,
+                              "currentEquation": "Corner_Y-Wood_Thickness/2-56"
+                            },
+                            {
+                              "name": "zDist",
+                              "ioValue": 0
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Assembly",
+                          "x": 0.7,
+                          "y": 0.5,
+                          "uniqueID": "id-90680",
+                          "ioValues": [
+                            {
+                              "name": "makeDisjoint",
+                              "ioValue": false
+                            },
+                            {
+                              "name": "Shape 1",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "Shape2",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "Shape3",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "Shape4",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ]
                         }
-                      ]
+                      ],
+                      "allConnectors": [
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-90648",
+                          "ap2ID": "id-90652"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-90652",
+                          "ap2ID": "id-90656"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-90656",
+                          "ap2ID": "id-90662"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-90656",
+                          "ap2ID": "id-90668"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-90656",
+                          "ap2ID": "id-90674"
+                        },
+                        {
+                          "ap2Name": "Shape 1",
+                          "ap1ID": "id-90662",
+                          "ap2ID": "id-90680"
+                        },
+                        {
+                          "ap2Name": "Shape2",
+                          "ap1ID": "id-90668",
+                          "ap2ID": "id-90680"
+                        },
+                        {
+                          "ap2Name": "Shape3",
+                          "ap1ID": "id-90674",
+                          "ap2ID": "id-90680"
+                        },
+                        {
+                          "ap2Name": "number or geometry",
+                          "ap1ID": "id-90680",
+                          "ap2ID": "id-90646"
+                        }
+                      ],
+                      "fileTypeVersion": 1
                     },
                     {
-                      "atomType": "Move",
-                      "x": 0.4,
-                      "y": 0.55,
-                      "uniqueID": "id-90542",
-                      "ioValues": [
+                      "atomType": "Molecule",
+                      "x": 0.2,
+                      "y": 0.75,
+                      "uniqueID": "id-90687",
+                      "name": "Front Scuppers",
+                      "topLevel": false,
+                      "allAtoms": [
                         {
-                          "name": "geometry",
-                          "ioValue": "__GEOMETRY_INPUT__"
+                          "atomType": "Output",
+                          "x": 0.98,
+                          "y": 0.5,
+                          "uniqueID": "id-90689",
+                          "ioValues": [
+                            {
+                              "name": "number or geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ]
                         },
                         {
-                          "name": "xDist",
-                          "ioValue": 1140,
-                          "currentEquation": "Half_Width-74"
+                          "atomType": "Rectangle",
+                          "x": 0.05,
+                          "y": 0.5,
+                          "uniqueID": "id-90691",
+                          "ioValues": [
+                            {
+                              "name": "x length",
+                              "ioValue": 25
+                            },
+                            {
+                              "name": "y length",
+                              "ioValue": 40
+                            }
+                          ]
                         },
                         {
-                          "name": "yDist",
-                          "ioValue": 820,
-                          "currentEquation": "Corner_Y+55"
+                          "atomType": "Extrude",
+                          "x": 0.15,
+                          "y": 0.5,
+                          "uniqueID": "id-90695",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "height",
+                              "ioValue": 62
+                            }
+                          ]
                         },
                         {
-                          "name": "zDist",
-                          "ioValue": 0
+                          "atomType": "Move",
+                          "x": 0.25,
+                          "y": 0.5,
+                          "uniqueID": "id-90699",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "xDist",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "yDist",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "zDist",
+                              "ioValue": -31
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Rotate",
+                          "x": 0.4,
+                          "y": 0.3,
+                          "uniqueID": "id-90705",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "x-axis degrees",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "y-axis degrees",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "z-axis degrees",
+                              "ioValue": -18
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Move",
+                          "x": 0.55,
+                          "y": 0.3,
+                          "uniqueID": "id-90711",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "xDist",
+                              "ioValue": 227.43650785996132,
+                              "currentEquation": "(Inner_Radius+Wood_Thickness/2)*cos(72*pi/180)"
+                            },
+                            {
+                              "name": "yDist",
+                              "ioValue": 699.977595993233,
+                              "currentEquation": "(Inner_Radius+Wood_Thickness/2)*sin(72*pi/180)"
+                            },
+                            {
+                              "name": "zDist",
+                              "ioValue": 0
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Rotate",
+                          "x": 0.4,
+                          "y": 0.7,
+                          "uniqueID": "id-90717",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "x-axis degrees",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "y-axis degrees",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "z-axis degrees",
+                              "ioValue": -56
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Move",
+                          "x": 0.55,
+                          "y": 0.7,
+                          "uniqueID": "id-90723",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "xDist",
+                              "ioValue": 610.1716534005106,
+                              "currentEquation": "(Inner_Radius+Wood_Thickness/2)*cos(34*pi/180)"
+                            },
+                            {
+                              "name": "yDist",
+                              "ioValue": 411.5659769544697,
+                              "currentEquation": "(Inner_Radius+Wood_Thickness/2)*sin(34*pi/180)"
+                            },
+                            {
+                              "name": "zDist",
+                              "ioValue": 0
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Assembly",
+                          "x": 0.75,
+                          "y": 0.5,
+                          "uniqueID": "id-90729",
+                          "ioValues": [
+                            {
+                              "name": "makeDisjoint",
+                              "ioValue": false
+                            },
+                            {
+                              "name": "Shape 1",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "Shape2",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "Shape3",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ]
                         }
-                      ]
-                    },
-                    {
-                      "atomType": "Move",
-                      "x": 0.4,
-                      "y": 0.7,
-                      "uniqueID": "id-90548",
-                      "ioValues": [
+                      ],
+                      "allConnectors": [
                         {
-                          "name": "geometry",
-                          "ioValue": "__GEOMETRY_INPUT__"
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-90691",
+                          "ap2ID": "id-90695"
                         },
                         {
-                          "name": "xDist",
-                          "ioValue": 1126,
-                          "currentEquation": "Half_Width-Back_Inset-Wood_Thickness-40"
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-90695",
+                          "ap2ID": "id-90699"
                         },
                         {
-                          "name": "yDist",
-                          "ioValue": 700,
-                          "currentEquation": "Corner_Y-65"
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-90699",
+                          "ap2ID": "id-90705"
                         },
                         {
-                          "name": "zDist",
-                          "ioValue": 0
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-90699",
+                          "ap2ID": "id-90717"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-90705",
+                          "ap2ID": "id-90711"
+                        },
+                        {
+                          "ap2Name": "Shape 1",
+                          "ap1ID": "id-90711",
+                          "ap2ID": "id-90729"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-90717",
+                          "ap2ID": "id-90723"
+                        },
+                        {
+                          "ap2Name": "Shape2",
+                          "ap1ID": "id-90723",
+                          "ap2ID": "id-90729"
+                        },
+                        {
+                          "ap2Name": "number or geometry",
+                          "ap1ID": "id-90729",
+                          "ap2ID": "id-90689"
                         }
-                      ]
-                    },
-                    {
-                      "atomType": "Move",
-                      "x": 0.4,
-                      "y": 0.85,
-                      "uniqueID": "id-90554",
-                      "ioValues": [
-                        {
-                          "name": "geometry",
-                          "ioValue": "__GEOMETRY_INPUT__"
-                        },
-                        {
-                          "name": "xDist",
-                          "ioValue": 1126,
-                          "currentEquation": "Half_Width-Back_Inset-Wood_Thickness-40"
-                        },
-                        {
-                          "name": "yDist",
-                          "ioValue": 343,
-                          "currentEquation": "Arm_Front_Y+Wood_Thickness+45"
-                        },
-                        {
-                          "name": "zDist",
-                          "ioValue": 0
-                        }
-                      ]
+                      ],
+                      "fileTypeVersion": 1
                     },
                     {
                       "atomType": "Assembly",
-                      "x": 0.6,
-                      "y": 0.4,
-                      "uniqueID": "id-90560",
+                      "x": 0.5,
+                      "y": 0.5,
+                      "uniqueID": "id-90735",
                       "ioValues": [
                         {
                           "name": "makeDisjoint",
@@ -7239,26 +7823,14 @@
                         {
                           "name": "Shape4",
                           "ioValue": "__GEOMETRY_INPUT__"
-                        },
-                        {
-                          "name": "Shape5",
-                          "ioValue": "__GEOMETRY_INPUT__"
-                        },
-                        {
-                          "name": "Shape6",
-                          "ioValue": "__GEOMETRY_INPUT__"
-                        },
-                        {
-                          "name": "Shape7",
-                          "ioValue": "__GEOMETRY_INPUT__"
                         }
                       ]
                     },
                     {
                       "atomType": "Rotate",
-                      "x": 0.72,
-                      "y": 0.6,
-                      "uniqueID": "id-90570",
+                      "x": 0.65,
+                      "y": 0.7,
+                      "uniqueID": "id-90742",
                       "ioValues": [
                         {
                           "name": "geometry",
@@ -7280,9 +7852,9 @@
                     },
                     {
                       "atomType": "Assembly",
-                      "x": 0.85,
+                      "x": 0.8,
                       "y": 0.5,
-                      "uniqueID": "id-90576",
+                      "uniqueID": "id-90748",
                       "ioValues": [
                         {
                           "name": "makeDisjoint",
@@ -7305,94 +7877,39 @@
                   ],
                   "allConnectors": [
                     {
-                      "ap2Name": "geometry",
-                      "ap1ID": "id-90511",
-                      "ap2ID": "id-90514"
-                    },
-                    {
-                      "ap2Name": "geometry",
-                      "ap1ID": "id-90514",
-                      "ap2ID": "id-90518"
-                    },
-                    {
-                      "ap2Name": "geometry",
-                      "ap1ID": "id-90518",
-                      "ap2ID": "id-90524"
-                    },
-                    {
-                      "ap2Name": "geometry",
-                      "ap1ID": "id-90518",
-                      "ap2ID": "id-90530"
-                    },
-                    {
-                      "ap2Name": "geometry",
-                      "ap1ID": "id-90518",
-                      "ap2ID": "id-90536"
-                    },
-                    {
-                      "ap2Name": "geometry",
-                      "ap1ID": "id-90518",
-                      "ap2ID": "id-90542"
-                    },
-                    {
-                      "ap2Name": "geometry",
-                      "ap1ID": "id-90518",
-                      "ap2ID": "id-90548"
-                    },
-                    {
-                      "ap2Name": "geometry",
-                      "ap1ID": "id-90518",
-                      "ap2ID": "id-90554"
-                    },
-                    {
                       "ap2Name": "Shape 1",
-                      "ap1ID": "id-90524",
-                      "ap2ID": "id-90560"
+                      "ap1ID": "id-90587",
+                      "ap2ID": "id-90735"
                     },
                     {
                       "ap2Name": "Shape2",
-                      "ap1ID": "id-90530",
-                      "ap2ID": "id-90560"
+                      "ap1ID": "id-90644",
+                      "ap2ID": "id-90735"
                     },
                     {
                       "ap2Name": "Shape3",
-                      "ap1ID": "id-90536",
-                      "ap2ID": "id-90560"
-                    },
-                    {
-                      "ap2Name": "Shape4",
-                      "ap1ID": "id-90542",
-                      "ap2ID": "id-90560"
-                    },
-                    {
-                      "ap2Name": "Shape5",
-                      "ap1ID": "id-90548",
-                      "ap2ID": "id-90560"
-                    },
-                    {
-                      "ap2Name": "Shape6",
-                      "ap1ID": "id-90554",
-                      "ap2ID": "id-90560"
+                      "ap1ID": "id-90687",
+                      "ap2ID": "id-90735"
                     },
                     {
                       "ap2Name": "geometry",
-                      "ap1ID": "id-90560",
-                      "ap2ID": "id-90570"
+                      "ap1ID": "id-90735",
+                      "ap2ID": "id-90742"
                     },
                     {
                       "ap2Name": "Shape 1",
-                      "ap1ID": "id-90560",
-                      "ap2ID": "id-90576"
+                      "ap1ID": "id-90735",
+                      "ap2ID": "id-90748"
                     },
                     {
                       "ap2Name": "Shape2",
-                      "ap1ID": "id-90570",
-                      "ap2ID": "id-90576"
+                      "ap1ID": "id-90742",
+                      "ap2ID": "id-90748"
                     },
                     {
                       "ap2Name": "number or geometry",
-                      "ap1ID": "id-90576",
-                      "ap2ID": "id-90509"
+                      "ap1ID": "id-90748",
+                      "ap2ID": "id-90585"
                     }
                   ],
                   "fileTypeVersion": 1
@@ -7425,8 +7942,8 @@
                   "ap2ID": "id-71804"
                 },
                 {
-                  "ap2Name": "Shape4",
-                  "ap1ID": "id-90507",
+                  "ap2Name": "Shape5",
+                  "ap1ID": "id-90583",
                   "ap2ID": "id-71999"
                 }
               ],
@@ -71621,8 +72138,8 @@
                     },
                     {
                       "name": "height",
-                      "ioValue": 748.0787941204453,
-                      "currentEquation": "(Back_Y+20-525)/cos(Gutter_Slope*pi/180)"
+                      "ioValue": 746.4924334267132,
+                      "currentEquation": "(Back_Y+20-(sqrt((Inner_Radius+Wood_Thickness)^2-(Center_Half_Width+Wood_Thickness/2)^2)+2))/cos(Gutter_Slope*pi/180)"
                     }
                   ]
                 },
@@ -71710,8 +72227,8 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 391.4968323583641,
-                      "currentEquation": "Arm_Pivot_Z-Wood_Thickness/2/cos(Drain_Slope*pi/180)+(Arm_Pivot_X-(Center_Half_Width+Wood_Thickness/2+6.35))*tan(Drain_Slope*pi/180)-9.35-(Back_Y+20-525)*tan(Gutter_Slope*pi/180)"
+                      "ioValue": 391.6406083211614,
+                      "currentEquation": "Arm_Pivot_Z-Wood_Thickness/2/cos(Drain_Slope*pi/180)+(Arm_Pivot_X-(Center_Half_Width+Wood_Thickness/2+6.35))*tan(Drain_Slope*pi/180)-9.35-(Back_Y+20-(sqrt((Inner_Radius+Wood_Thickness)^2-(Center_Half_Width+Wood_Thickness/2)^2)+2))*tan(Gutter_Slope*pi/180)"
                     }
                   ]
                 },
@@ -71737,8 +72254,8 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 391.4968323583641,
-                      "currentEquation": "Arm_Pivot_Z-Wood_Thickness/2/cos(Drain_Slope*pi/180)+(Arm_Pivot_X-(Center_Half_Width+Wood_Thickness/2+6.35))*tan(Drain_Slope*pi/180)-9.35-(Back_Y+20-525)*tan(Gutter_Slope*pi/180)"
+                      "ioValue": 391.6406083211614,
+                      "currentEquation": "Arm_Pivot_Z-Wood_Thickness/2/cos(Drain_Slope*pi/180)+(Arm_Pivot_X-(Center_Half_Width+Wood_Thickness/2+6.35))*tan(Drain_Slope*pi/180)-9.35-(Back_Y+20-(sqrt((Inner_Radius+Wood_Thickness)^2-(Center_Half_Width+Wood_Thickness/2)^2)+2))*tan(Gutter_Slope*pi/180)"
                     }
                   ]
                 },
@@ -72097,8 +72614,8 @@
                     },
                     {
                       "name": "height",
-                      "ioValue": 667.7481853558338,
-                      "currentEquation": "(Half_Width-9-540)/cos(Gutter_Slope*pi/180)"
+                      "ioValue": 664.0328947004705,
+                      "currentEquation": "(Half_Width-9-(Center_Half_Width+Wood_Thickness/2+14.7))/cos(Gutter_Slope*pi/180)"
                     }
                   ]
                 },
@@ -72120,11 +72637,11 @@
                     },
                     {
                       "name": "Number Needed",
-                      "ioValue": 0.55
+                      "ioValue": 0.54
                     },
                     {
                       "name": "Cost (USD)",
-                      "ioValue": 4.57
+                      "ioValue": 4.49
                     },
                     {
                       "name": "Source Link",
@@ -72134,8 +72651,8 @@
                   ],
                   "BOMitem": {
                     "BOMitemName": "Aluminum U-channel, 1/2 x 1/2 x 1/16 in, 48 in length",
-                    "numberNeeded": 0.55,
-                    "costUSD": 4.57,
+                    "numberNeeded": 0.54,
+                    "costUSD": 4.49,
                     "source": "https://orangealuminum.com/c6305000500063/"
                   }
                 },
@@ -72210,8 +72727,8 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 398.452243024022,
-                      "currentEquation": "Arm_Pivot_Z-Wood_Thickness/2/cos(Drain_Slope*pi/180)+(Arm_Pivot_X-540)*tan(Drain_Slope*pi/180)-9.35-(Half_Width-9-540)*tan(Gutter_Slope*pi/180)"
+                      "ioValue": 398.53024019811124,
+                      "currentEquation": "Arm_Pivot_Z-Wood_Thickness/2/cos(Drain_Slope*pi/180)+(Arm_Pivot_X-(Center_Half_Width+Wood_Thickness/2+14.7))*tan(Drain_Slope*pi/180)-9.35-(Half_Width-9-(Center_Half_Width+Wood_Thickness/2+14.7))*tan(Gutter_Slope*pi/180)"
                     }
                   ]
                 },
@@ -72261,8 +72778,8 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 398.452243024022,
-                      "currentEquation": "Arm_Pivot_Z-Wood_Thickness/2/cos(Drain_Slope*pi/180)+(Arm_Pivot_X-540)*tan(Drain_Slope*pi/180)-9.35-(Half_Width-9-540)*tan(Gutter_Slope*pi/180)"
+                      "ioValue": 398.53024019811124,
+                      "currentEquation": "Arm_Pivot_Z-Wood_Thickness/2/cos(Drain_Slope*pi/180)+(Arm_Pivot_X-(Center_Half_Width+Wood_Thickness/2+14.7))*tan(Drain_Slope*pi/180)-9.35-(Half_Width-9-(Center_Half_Width+Wood_Thickness/2+14.7))*tan(Gutter_Slope*pi/180)"
                     }
                   ]
                 },
@@ -72689,8 +73206,8 @@
                     },
                     {
                       "name": "height",
-                      "ioValue": 679.7977766705255,
-                      "currentEquation": "(Half_Width+3-540)/cos(Gutter_Slope*pi/180)"
+                      "ioValue": 676.0824860151622,
+                      "currentEquation": "(Half_Width+3-(Center_Half_Width+Wood_Thickness/2+14.7))/cos(Gutter_Slope*pi/180)"
                     }
                   ]
                 },
@@ -72712,11 +73229,11 @@
                     },
                     {
                       "name": "Number Needed",
-                      "ioValue": 0.56
+                      "ioValue": 0.55
                     },
                     {
                       "name": "Cost (USD)",
-                      "ioValue": 4.65
+                      "ioValue": 4.57
                     },
                     {
                       "name": "Source Link",
@@ -72726,8 +73243,8 @@
                   ],
                   "BOMitem": {
                     "BOMitemName": "Aluminum U-channel, 1/2 x 1/2 x 1/16 in, 48 in length",
-                    "numberNeeded": 0.56,
-                    "costUSD": 4.65,
+                    "numberNeeded": 0.55,
+                    "costUSD": 4.57,
                     "source": "https://orangealuminum.com/c6305000500063/"
                   }
                 },
@@ -72802,8 +73319,8 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 383.64916648664985,
-                      "currentEquation": "Stern_Pivot_Z-Wood_Thickness/2/cos(Drain_Slope*pi/180)+(Stern_Pivot_Y-(Corner_Y+Wood_Thickness/2+6.35))*tan(Drain_Slope*pi/180)-9.35-(Half_Width+3-540)*tan(Gutter_Slope*pi/180)"
+                      "ioValue": 383.9858928649302,
+                      "currentEquation": "Stern_Pivot_Z-Wood_Thickness/2/cos(Drain_Slope*pi/180)+(Stern_Pivot_Y-(Corner_Y+Wood_Thickness/2+6.35))*tan(Drain_Slope*pi/180)-9.35-(Half_Width+3-(Center_Half_Width+Wood_Thickness/2+14.7))*tan(Gutter_Slope*pi/180)"
                     }
                   ]
                 },
@@ -72853,8 +73370,8 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 383.64916648664985,
-                      "currentEquation": "Stern_Pivot_Z-Wood_Thickness/2/cos(Drain_Slope*pi/180)+(Stern_Pivot_Y-(Corner_Y+Wood_Thickness/2+6.35))*tan(Drain_Slope*pi/180)-9.35-(Half_Width+3-540)*tan(Gutter_Slope*pi/180)"
+                      "ioValue": 383.9858928649302,
+                      "currentEquation": "Stern_Pivot_Z-Wood_Thickness/2/cos(Drain_Slope*pi/180)+(Stern_Pivot_Y-(Corner_Y+Wood_Thickness/2+6.35))*tan(Drain_Slope*pi/180)-9.35-(Half_Width+3-(Center_Half_Width+Wood_Thickness/2+14.7))*tan(Gutter_Slope*pi/180)"
                     }
                   ]
                 },
